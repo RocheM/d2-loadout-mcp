@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to config.json and fill in. config.json + tokens.json are secrets - keep them local, never commit.",
+  "bungie_api_key": "<from your Bungie app: API Key>",
+  "oauth_client_id": "<from your Bungie app: OAuth client_id>",
+  "oauth_client_secret": "<from your Bungie app: OAuth client_secret (Confidential app)>",
+  "dim_api_key": "<the X-API-Key DIM's web app sends to api.destinyitemmanager.com>",
+  "dim_api_token": "<paste the dimApiToken.accessToken from DIM local storage; lasts ~30 days>",
+  "_membership": "Leave membership_id blank to look it up from your Bungie account (cross-save aware).",
+  "membership_type": 3,
+  "membership_id": ""
+}

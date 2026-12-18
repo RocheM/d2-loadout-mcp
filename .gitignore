@@ -1,0 +1,9 @@
+# Secrets: never commit
+config.json
+tokens.json
+
+# Downloaded Bungie manifest and derived data
+cache/
+
+__pycache__/
+*.pyc
